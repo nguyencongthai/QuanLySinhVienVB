@@ -1,0 +1,58 @@
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.exe
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.deps.json
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.runtimeconfig.json
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.dll
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.pdb
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.vbproj.AssemblyReference.cache
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.Form1.resources
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.Form2.resources
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.vbproj.GenerateResource.cache
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.GeneratedMSBuildEditorConfig.editorconfig
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.AssemblyInfoInputs.cache
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.AssemblyInfo.vb
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.vbproj.CoreCompileInputs.cache
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCo.45AFA392.Up2Date
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.dll
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\refint\NguyenCongThai_QuanLySinhVien.dll
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.pdb
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.genruntimeconfig.cache
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\ref\NguyenCongThai_QuanLySinhVien.dll
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.Form3.resources
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.Form4.resources
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.Form5.resources
+D:\Đồ án\VB\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.Form6.resources
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.exe
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.deps.json
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.runtimeconfig.json
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.dll
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.pdb
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.vbproj.AssemblyReference.cache
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.Form1.resources
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.Form2.resources
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.Form3.resources
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.Form4.resources
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.Form5.resources
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.Form6.resources
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.vbproj.GenerateResource.cache
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.GeneratedMSBuildEditorConfig.editorconfig
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.AssemblyInfoInputs.cache
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.AssemblyInfo.vb
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.vbproj.CoreCompileInputs.cache
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCo.45AFA392.Up2Date
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.dll
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\refint\NguyenCongThai_QuanLySinhVien.dll
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.pdb
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\NguyenCongThai_QuanLySinhVien.genruntimeconfig.cache
+C:\VSC\NguyenCongThai_QuanLySinhVien\NguyenCongThai_QuanLySinhVien\obj\Debug\net8.0-windows\ref\NguyenCongThai_QuanLySinhVien.dll
